@@ -1,0 +1,11 @@
+# The World on Friday — 4 December 2026 in one image
+
+[![make.fun bounty](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Zeetian5/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Zeetian5/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+
+Our entry for the [make.fun news-image-20261204 bounty](https://make.fun/bounty/news-image-20261204): one image that sums up the world's news of Friday 4 December 2026.
+
+The picture is a one-page newspaper, "The World on Friday", in deep teal with soft-gold and vermillion accents: 15 stories across 7 regions and 12 fields, drawn from 11 sources — three lead stories with big drawn scenes, a key-fact tag, a numbered pin and a line on why each matters (Kim Jong Un crossing home after his China state visit, Kyiv observing a day of mourning for the 13 killed in the week's attacks, Italy's general strike stopping the trains), eight more pictured stories with smaller scenes, and the rest of the morning in an "also today" list. A labelled band inside the masthead — Friday in numbers — carries the day's early figures (13 dead mourned in Kyiv, the Kospi opening 1.83% higher, western Sydney at 40–41°C, the US jobs report due at 13:30 UTC, five years sought for John Bolton, Italy's 24-hour strike). This is the morning edition, set a few hours into the UTC day: the stories still to land — India's rate decision, the US jobs report, the Bolton sentencing and game 9 of the chess title match in Geneva — ride as DUE cards rather than results. A world map pins the eleven pictured stories in two colours, and a "date check" line lists the stories left out on purpose because they are not 4 December news — including the Hormuz mine claim and the €112bn Europe weather-cost study, both reported on 3 December and carried by other pages as Friday news. Every pictured story opens with a region and field kicker, names its sources and carries a status badge (OFFICIAL, CONFIRMED, REPORTED or DUE); every figure is as the day's wire reported it, and claims are labelled as claims.
+
+The program at `main.ts` (Node 22) copies `entry.png` to `/output/entry.png`; the image is a 1024×1024 PNG of 212,381 bytes.
